@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Rocas y minerales</title>
+    <link>https://www./</link>
+    <description>Información y noticias de mineralogia, cristalografia y petrologia</description>
+    <language>es-ES</language>
+    <item>
+      <title>Elementos Nativos</title>
+      <link>https://www./</link>
+      <description>
+        En este apartado se encuentra la tabla de los elementos nativos.
+      </description>
+      <pubDate>Sat, 09 Mar 2024 22:30:07 GMT</pubDate>
+      <category>Categoria A</category>
+    </item>
+    <item>
+      <title>Minerales</title>
+      <link>https://www./</link>
+      <description>
+       Clasificación de los minerales
+      </description>
+      <pubDate>Sat, 09 Mar 2024 22:30:07 GMT</pubDate>
+      <category>Categoria A</category>
+    </item>
+    <item>
+      <title>Rocas</title>
+      <link>https://www./</link>
+      <description>
+       Clasificación de las Rocas
+      </description>
+      <pubDate>Sat, 09 Mar 2024 22:30:07 GMT</pubDate>
+      <category>Categoria A</category>
+    </item>
+    <item>
+      <title>Óxidos</title>
+      <link>https://www./</link>
+      <description>
+       Clasificación de los minerales Óxidos
+      </description>
+      <pubDate>Sat, 09 Mar 2024 22:30:07 GMT</pubDate>
+      <category>Categoria B</category>
+    </item>
+    <item>
+      <title>Haluros</title>
+      <link>https://www./</link>
+      <description>
+     Clasificación de los minerales Haluros
+      </description>
+      <pubDate>Sat, 09 Mar 2024 22:30:07 GMT</pubDate>
+      <category>Categoria B</category>
+    </item>
+    <item>
+      <title>Ígneas</title>
+      <link>https://www./</link>
+      <description>
+     Clasificación de los rocas ígneas
+      </description>
+      <pubDate>Sat, 09 Mar 2024 22:30:07 GMT</pubDate>
+      <category>Categoria C</category>
+    </item>
+  </channel>
+</rss>

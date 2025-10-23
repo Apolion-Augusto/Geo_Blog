@@ -1,0 +1,11 @@
+#logo{
+   
+    width: 70px;
+   
+}
+
+@media(min-width: 768px){
+    .new-input{
+        width: 50%;
+    }
+}
